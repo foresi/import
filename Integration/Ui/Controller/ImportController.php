@@ -6,7 +6,7 @@
 
 declare(strict_types=1);
 
-namespace Foresi\Import\Infrastructure\Controller;
+namespace Foresi\Import\Integration\Ui\Controller;
 
 use Foresi\Audit\Application\AuditActor;
 use Foresi\Identity\Application\OwnerCheck;
@@ -32,12 +32,13 @@ use Foresi\Import\Domain\Import;
 use Foresi\Import\Domain\ImportRow;
 use Foresi\Import\Domain\ImportState;
 use Foresi\Import\Infrastructure\Column\HistoryRow;
-use Foresi\Import\Infrastructure\Column\ImportColumns;
-use Foresi\Import\Infrastructure\Column\ImportPreviewColumns;
+use Foresi\Import\Infrastructure\Controller\MappingSubmission;
+use Foresi\Import\Integration\Ui\Column\ImportColumns;
+use Foresi\Import\Integration\Ui\Column\ImportPreviewColumns;
 use Foresi\Shared\Application\View\ListSlot;
-use Foresi\Shared\Application\View\ListTables;
 use Foresi\Shared\Domain\Id;
 use Foresi\Shared\Infrastructure\View\FilterSheet;
+use Foresi\Ui\Contract\ListTables;
 use Foresi\Ui\Contract\WorkingState;
 use Psr\Clock\ClockInterface;
 use Symfony\Bundle\FrameworkBundle\Controller\AbstractController;
@@ -82,7 +83,6 @@ final class ImportController extends AbstractController
         private readonly ImportLists $importLists,
         private readonly ImportPreviewLists $previewLists,
         private readonly ImportPreviewColumns $previewColumns,
-        /** @var ListTables<WorkingState> */
         private readonly ListTables $listTable,
         private readonly FilterSheet $filterSheet,
         private readonly AuditActor $actor,

@@ -6,9 +6,10 @@
 
 declare(strict_types=1);
 
-namespace Foresi\Import\Infrastructure\Column;
+namespace Foresi\Import\Integration\Ui\Column;
 
 use Foresi\Import\Application\View\ImportLists;
+use Foresi\Import\Infrastructure\Column\HistoryRow;
 use Foresi\Shared\Domain\View\AttributeType;
 use Foresi\Ui\Contract\Attribute;
 use Foresi\Ui\Contract\DataSource;

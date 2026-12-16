@@ -6,7 +6,7 @@
 
 declare(strict_types=1);
 
-namespace Foresi\Import\Infrastructure\Column;
+namespace Foresi\Import\Integration\Ui\Column;
 
 use Foresi\Import\Application\Target\TargetRegistry;
 use Foresi\Import\Application\View\ImportPreviewLists;

@@ -6,7 +6,7 @@
 
 declare(strict_types=1);
 
-namespace Foresi\Import\Infrastructure\Navigation;
+namespace Foresi\Import\Integration\Ui\Navigation;
 
 use Foresi\Audit\Application\AuditActor;
 use Foresi\Import\Application\Imports;

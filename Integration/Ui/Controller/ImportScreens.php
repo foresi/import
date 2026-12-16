@@ -6,7 +6,7 @@
 
 declare(strict_types=1);
 
-namespace Foresi\Import\Infrastructure\Controller;
+namespace Foresi\Import\Integration\Ui\Controller;
 
 use Foresi\Identity\Application\UserRepository;
 use Foresi\Import\Application\ImportRefused;
@@ -41,6 +41,8 @@ use Foresi\Import\Domain\NormalisationOptions;
 use Foresi\Import\Domain\ReplaceScope;
 use Foresi\Import\Domain\ValueNormaliser;
 use Foresi\Import\Infrastructure\Column\HistoryRow;
+use Foresi\Import\Infrastructure\Controller\MappingSubmission;
+use Foresi\Import\Infrastructure\Controller\TargetPagesRegistry;
 use Foresi\Shared\Domain\Countries;
 use Foresi\Ui\Contract\Opens;
 use Foresi\Ui\Contract\WorkingState;

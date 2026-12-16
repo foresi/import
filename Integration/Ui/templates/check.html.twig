@@ -1,7 +1,7 @@
 {# SPDX-License-Identifier: AGPL-3.0-only #}
 {% extends '@Import/_flow.html.twig' %}
 
-{% set token = csrf_token(constant('Foresi\\Import\\Infrastructure\\Controller\\ImportController::TOKEN')) %}
+{% set token = csrf_token(constant('Foresi\\Import\\Integration\\Ui\\Controller\\ImportController::TOKEN')) %}
 {% set form_invalid = confirmationError|default(null) is not null %}
 
 {% block title %}{{ import.originalName }}{% endblock %}
@@ -57,7 +57,7 @@
                         {{ include('@Ui/components/_list_table.html.twig', {t: rows, caption: 'import.check.preview'|trans}) }}
                     </div>
                 {% endif %}
-                {% if screen.preview.more %}<p class="mb-0 mt-2 text-small text-muted">{{ 'import.check.preview_more'|trans({count: constant('Foresi\\Import\\Infrastructure\\Controller\\ImportScreens::PREVIEW_ROWS')}) }}</p>{% endif %}
+                {% if screen.preview.more %}<p class="mb-0 mt-2 text-small text-muted">{{ 'import.check.preview_more'|trans({count: constant('Foresi\\Import\\Integration\\Ui\\Controller\\ImportScreens::PREVIEW_ROWS')}) }}</p>{% endif %}
             </twig:Ui:Card>
         {% endif %}
 
